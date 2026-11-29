@@ -44,11 +44,6 @@ Wynik: Osoba rezerwuje wolny termin; Prowadzącemu ten termin staje się zajęty
 6. Osoba widzi potwierdzenie rezerwacji
 
 Rozszerzenia:
-1a. Osoba próbuje się umówić na swoje własne zajęcia (jest Prowadzącym i Osobą)
-1a1. System informuje, że nie można umówić się na zajęcia do samego siebie
-1a2. Osoba widzi komunikat i przyjmuje do wiadomości
-1a3. Scenariusz wraca do kroku 1
-
 2a. Oferta nie ma wolnych terminów
 2a1. System informuje o braku wolnych terminów i niemożliwości dokonania rezerwacji wybranej oferty u konkretnego Prowadzącego i zachęca do sprawdzenia innym razem
 2a2. Osoba widzi komunikat i przyjmuje do wiadomości
@@ -64,7 +59,7 @@ Rozszerzenia:
 4a2. Przypadek kończy się bez rezerwacji
 
 4b. Osoba klika „Zarezerwuj” dwa razy albo internet się zrywa i przeglądarka wysyła żądanie ponownie
-4b1. System traktuje to jako jedno żądanie
+4b1. System traktuje to jako jedno żądanie. Świadome ponowne złożenie po powrocie do wyboru terminu to nowe złożenie — rozszerzenie 5b (R-053)
 4b2. Osoba widzi potwierdzenie tej samej rezerwacji; scenariusz wraca do kroku 6
 
 4c. Sesja wygasła, gdy podsumowanie było otwarte
@@ -81,7 +76,7 @@ Rozszerzenia:
 5b2. Osoba widzi komunikat i przyjmuje do wiadomości
 5b3. Scenariusz wraca do kroku 2
 
-5c. Osoba próbuje się umówić na własne zajęcia
+5c. Osoba próbuje się umówić na własne zajęcia (R-025; sprawdzane dopiero tutaj, R-052)
 5c1. System pokazuje informację o tym, że takiej akcji nie można wykonać
 5c2. Osoba widzi komunikat i przyjmuje do wiadomości
 5c3. Scenariusz wraca do kroku 1
@@ -91,6 +86,18 @@ Rozszerzenia:
 5d2. Osoba widzi komunikat i przyjmuje do wiadomości
 5d3. Scenariusz wraca do kroku 2
 
+5e. Forma wybrana w podsumowaniu nie jest już możliwa w tym terminie, a ten sam czas jest nadal wolnym terminem w innej formie (R-049)
+5e1. System pokazuje informację o tym, że wybrana forma nie jest już możliwa w tym terminie
+5e2. Osoba widzi komunikat i przyjmuje do wiadomości
+5e3. Scenariusz wraca do kroku 2
+
+5f. Prowadzący wycofał ofertę przed złożeniem rezerwacji (R-051)
+5f1. System pokazuje informację o tym, że oferta została wycofana
+5f2. Osoba widzi komunikat i przyjmuje do wiadomości
+5f3. Osoba wraca do katalogu z filtrami, których używała, albo do całego katalogu; przypadek kończy się bez rezerwacji
+
+Gdy naraz zachodzi kilka powodów odmowy z kroku 5, Osoba widzi jedną informację w kolejności z R-054.
+
 6a. Osoba nie widzi potwierdzenia (np. zerwało się połączenie)
 6a1. Osoba otwiera listę swoich rezerwacji i widzi nową rezerwację.
 6a2. Przypadek kończy się sukcesem.
@@ -99,7 +106,7 @@ Rozszerzenia:
 Aktor: Osoba
 Cel: Anulować rezerwację
 Warunki wstępne: Osoba jest uczestnikiem albo prowadzącym tej rezerwacji; Spotkanie jeszcze się nie zaczęło; Rezerwacja musi być aktywna
-Wynik: Rezerwacja jest anulowana i zostaje w historii; czas spotkania z przerwą przestaje być zajęty dla obu osób, niezależnie od tego, kto anulował; druga strona widzi anulowanie na swojej liście
+Wynik: Rezerwacja jest anulowana i zostaje w historii, a obie strony nadal widzą jej szczegóły (R-058); czas spotkania z przerwą przestaje być zajęty dla obu osób, niezależnie od tego, kto anulował; druga strona widzi anulowanie na swojej liście razem z tym, kto anulował (R-060)
 
 ```mermaid
 flowchart TD
@@ -141,8 +148,8 @@ Wynik: Nowe przedziały dostępności (z miejscem i formami) są zapisane w graf
 flowchart TD
   n1["Prowadzący wybiera profil, dla którego chce ustalić grafik"]
   n2(["System pokazuje grafik dla wybranego profilu"])
-  n3["Prowadzący dodaje przedziały dostępności: dzień, od–do, miejsce i formy"]
-  n4(["System sprawdza, czy nowe przedziały nie nakładają się z innymi przedziałami prowadzącego (R-012), czy każdy kończy się po swoim początku, czy żaden nie leży w całości w przeszłości (R-045), czy każdy ma co najmniej jedną formę i czy ma miejsce, gdy wśród form jest stacjonarna; zapisuje wszystkie (R-044) i pokazuje potwierdzenie"])
+  n3["Prowadzący dodaje przedziały dostępności: chwilę rozpoczęcia i chwilę zakończenia (data i godzina; przedział może przechodzić przez północ, R-018), miejsce i formy"]
+  n4(["System sprawdza, czy profil należy do prowadzącego (R-048), czy nowe przedziały nie nakładają się z innymi przedziałami prowadzącego (R-012), czy każdy kończy się po swoim początku, czy żaden nie leży w całości w przeszłości (R-045), czy każdy ma co najmniej jedną formę i czy ma miejsce, gdy wśród form jest stacjonarna; zapisuje wszystkie (R-044) i pokazuje potwierdzenie"])
   n5["Prowadzący zapisuje zmiany w grafiku"]
   n7["Prowadzący przyjmuje do wiadomości informację"]
   n8{{"Przypadek zakończony sukcesem"}}
@@ -151,6 +158,7 @@ flowchart TD
   n11{{"Przypadek zakończony brakiem sukcesu"}}
   n12(["System nie zapisuje żadnego przedziału (R-044), zachowuje wpisane i pokazuje, który przedział jest niepoprawny i dlaczego"])
   n13["Prowadzący poprawia dodane przedziały"]
+  n14(["System nie zapisuje żadnego przedziału i informuje, że grafik profilu ustawia tylko jego właściciel (R-048)"])
 
   n1 --> n2
   n2 --> n3
@@ -161,7 +169,9 @@ flowchart TD
   n3 -->|"Prowadzący rezygnuje"| n9
   n9 --> n10
   n10 --> n11
-  n4 -->|"przedział nakłada się z innym przedziałem prowadzącego, kończy się przed początkiem, leży w całości w przeszłości, nie ma żadnej formy albo ma formę stacjonarną bez miejsca"| n12
+  n4 -->|"przedział nakłada się z innym przedziałem prowadzącego, nie kończy się po swoim początku (także koniec = początek), leży w całości w przeszłości, nie ma żadnej formy albo ma formę stacjonarną bez miejsca"| n12
   n12 --> n13
   n13 --> n5
+  n4 -->|"profil nie należy do prowadzącego"| n14
+  n14 --> n11
 ```
