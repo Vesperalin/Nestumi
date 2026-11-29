@@ -3,6 +3,8 @@
 A booking platform for mental health and wellbeing services: find a specialist, compare offers, book a 1:1 session and manage it.
 
 > **Status: domain modeling.** No application code yet. The project starts with requirements, a domain model and recorded decisions; implementation comes after the database design.
+>
+> Done so far: glossary, key use cases, business rules with examples and counterexamples, 63 recorded decisions. Next: lifecycles and state transitions.
 
 ## Why this project
 
@@ -39,5 +41,6 @@ I use Claude Code as a reviewer, tutor and sparring partner, configured with pro
 | [project-brief.md](docs/project-brief.md) | Problem, users, v1 scope, simplifications, risks |
 | [glossary.md](docs/glossary.md) | Ubiquitous language of the domain |
 | [use-cases.md](docs/use-cases.md) | Key flows: booking, cancellation, setting availability |
+| [business-rules.md](docs/business-rules.md) | Business rules per use case, each with examples and violations (Example Mapping) |
 | [decisions.md](docs/decisions.md) | Decision log: decisions, assumptions, open questions |
 | [roadmap.md](docs/roadmap.md) | Learning roadmap: from domain modeling to deployment, performance and real-time |
