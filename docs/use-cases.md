@@ -24,6 +24,8 @@ Nie są osobnymi celami: logowanie (krok wewnątrz innych celów), zmiana miejsc
 
 Poza v1: zapoznać się z powiadomieniami (R-038), dodać lub zmienić link do spotkania online (R-039).
 
+Pełne opisy mają UC-3, UC-4 i UC-11. Pozostałe cele dostają pełny opis przed implementacją; do tego czasu ich reguły są w `docs/decisions.md` (np. UC-1: R-013, R-073; UC-12: R-063, R-072).
+
 ## Pełne opisy
 
 ### UC-3: zarezerwować wolny termin

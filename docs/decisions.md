@@ -16,10 +16,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Przeglądanie i wyszukiwanie ofert nie wymaga konta. Robi to anonimowy odwiedzający.
-- **Powód:** do uzupełnienia
+- **Powód:** osoba, która szuka pomocy, najpierw porównuje oferty — konto na tym etapie to zbędna bariera; zgodne z briefem (sekcja „Katalog ofert”).
 - **Rozważane alternatywy:** katalog dostępny tylko po zalogowaniu.
 - **Koszt / konsekwencje:** publiczne informacje muszą być wyraźnie oddzielone od prywatnych; to, co widać w katalogu, nie może zależeć od tego, kto ogląda.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** w katalogu pojawią się dane, które powinni widzieć tylko zalogowani, albo nadużycia, np. masowe pobieranie katalogu.
 - **Powiązane pojęcia i wpisy:** Anonimowy odwiedzający, Oferta, R-002, R-004
 - **Status wpisu:** aktualny
 
@@ -27,10 +27,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Każda akcja, np. rezerwacja, wymaga konta i zalogowania.
-- **Powód:** do uzupełnienia
+- **Powód:** rezerwacja musi należeć do rozpoznawalnej osoby — bez konta nie da się sprawdzić jej własnych kolizji (R-036, R-053), pokazać jej rezerwacji ani pozwolić jej anulować.
 - **Rozważane alternatywy:** rezerwacja bez konta, np. tylko z adresem e-mail.
 - **Koszt / konsekwencje:** anonimowy odwiedzający, który chce zarezerwować, musi zalogować się w trakcie — scenariusz do kroku 2 (rozstrzyga R-005). Otwarte pozostaje, czy w v1 istnieje rejestracja, czy tylko konta testowe (rozstrzyga R-026).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** wielu odwiedzających rezygnuje z rezerwacji w chwili, gdy system prosi o konto.
 - **Powiązane pojęcia i wpisy:** Anonimowy odwiedzający, Konto, Złożenie rezerwacji, R-001, R-003
 - **Status wpisu:** aktualny
 
@@ -38,10 +38,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Zanim termin zostanie zajęty, uczestnik potwierdza rezerwację po obejrzeniu podsumowania. Dotyczy to zarówno kogoś zalogowanego wcześniej, jak i kogoś, kto loguje się dopiero teraz. Do tego momentu termin nie jest blokowany.
-- **Powód:** do uzupełnienia
+- **Powód:** uczestnik widzi wszystkie warunki, zanim się zobowiąże, bo rezerwacja je zapisuje (R-007). Bez blokady jest jedna reguła: termin sprawdza się przy złożeniu; blokada wymagałaby wygasania i jego obsługi.
 - **Rozważane alternatywy:** tymczasowa blokada terminu na kilka minut po jego wybraniu — większy mechanizm, poza v1.
 - **Koszt / konsekwencje:** termin może zostać zajęty przez kogoś innego między podsumowaniem a złożeniem rezerwacji. Wolny termin jest sprawdzany dopiero przy złożeniu — scenariusz błędu do kroku 2 (rozstrzyga R-037).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** odmowy „termin zajęty” między podsumowaniem a złożeniem (R-037) zdarzają się często.
 - **Powiązane pojęcia i wpisy:** Złożenie rezerwacji, Potwierdzenie, Wolny termin, R-002, R-005
 - **Status wpisu:** aktualny
 
@@ -49,10 +49,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Anonimowy odwiedzający widzi publiczne, niekrytyczne informacje: oferty, profile prowadzących i wolne terminy. Nie widzi grafiku prowadzącego ani danych rezerwacji. Do wykonania akcji potrzebne jest konto (R-002).
-- **Powód:** do uzupełnienia
+- **Powód:** odwiedzający potrzebuje tylko tego, co może zarezerwować; grafik pokazuje też czas już zajęty, więc wprowadzałby w błąd i ujawniał więcej o prowadzącym.
 - **Rozważane alternatywy:** pokazywanie grafiku — odwiedzający nie wiedziałby wtedy, co jest naprawdę wolne.
 - **Koszt / konsekwencje:** z wolnych terminów można wywnioskować, kiedy prowadzący ma rezerwacje, choć nie z kim — przyjęte świadomie. Pełna lista „niekrytycznych informacji” wymaga doprecyzowania.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący chcą pokazywać grafik publicznie.
 - **Powiązane pojęcia i wpisy:** Anonimowy odwiedzający, Wolny termin, Grafik, R-001
 - **Status wpisu:** aktualny
 
@@ -63,7 +63,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** osoba nie traci wyboru tuż przed rezerwacją; zajęcie terminu w międzyczasie obsługuje sprawdzenie przy złożeniu rezerwacji (R-037), więc nie trzeba wstrzymania terminu.
 - **Rozważane alternatywy:** wybór od nowa po zalogowaniu; logowanie przed wyborem terminu (sprzeczne z R-001, R-004); czasowe wstrzymanie terminu (`docs/brainstorming.md`, 5.2).
 - **Koszt / konsekwencje:** osoba może wrócić do podsumowania terminu, który w międzyczasie przestał być wolny, i dostać odmowę dopiero przy złożeniu rezerwacji; termin może też w międzyczasie minąć — do rozważenia w rozszerzeniach UC-3. Jak długo system pamięta wybór — szczegół działania, etap 6.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** odmowy po powrocie z logowania zdarzają się często.
 - **Powiązane pojęcia i wpisy:** Anonimowy odwiedzający, Złożenie rezerwacji, R-002, R-003, R-037, R-051
 - **Status wpisu:** aktualny; doprecyzowany przez R-051 — filtry katalogu też są pamiętane po zalogowaniu w trakcie
 
@@ -71,10 +71,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Oferta może istnieć jako szkic: nieopublikowana, niewidoczna w katalogu i niedostępna do rezerwacji.
-- **Powód:** do uzupełnienia
+- **Powód:** prowadzący może przygotować ofertę na raty, a niekompletna oferta nie trafia do katalogu (R-071).
 - **Rozważane alternatywy:** oferta od razu publikowana przy dodaniu.
 - **Koszt / konsekwencje:** szkic można swobodnie edytować, bo nie ma rezerwacji. Propozycja: usuwać można tylko szkic — opublikowanej oferty nie, bo rezerwacje straciłyby punkt odniesienia w historii. Pełny cykl życia oferty — krok 4.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący nie korzystają ze szkiców i publikują od razu.
 - **Powiązane pojęcia i wpisy:** Oferta, Publikacja, R-007
 - **Status wpisu:** aktualny; cykl życia oferty: R-066, propozycja o usuwaniu przyjęta w R-067
 
@@ -82,7 +82,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** W chwili złożenia rezerwacja zapisuje wszystkie warunki oferty. Późniejsza edycja oferty dotyczy tylko nowych rezerwacji i nie zmienia istniejących.
-- **Powód:** do uzupełnienia. przewidywalność dla uczestnika; zachowana historia tego, na co strony się umówiły; zmiana czasu trwania oferty nie wywoła kolizji w istniejących rezerwacjach.
+- **Powód:** uczestnik zgodził się na konkretne warunki; zmiana ceny albo czasu po fakcie zmieniałaby te ustalenia bez jego zgody.. przewidywalność dla uczestnika; zachowana historia tego, na co strony się umówiły; zmiana czasu trwania oferty nie wywoła kolizji w istniejących rezerwacjach.
 - **Rozważane alternatywy:** rezerwacja zawsze pokazuje aktualne dane oferty; wersje oferty; blokada edycji wybranych pól; nowa oferta zamiast edycji; zmiana obejmuje istniejące rezerwacje z powiadomieniem.
 - **Koszt / konsekwencje:** każda zmiana istniejącej rezerwacji musi być osobną, świadomą czynnością, a nie skutkiem edycji oferty. Później łatwo dodać wyjątki (pola przechodzące do istniejących rezerwacji, zmiany wymagające nowej oferty). Odwrotne przejście — od rezerwacji bez zapisanych warunków — utraciłoby historię uzgodnień.
 - **Warunek ponownego rozważenia:** potrzeba pełnej historii zmian samej oferty → wersje oferty.
@@ -129,7 +129,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** odpowiada rzeczywistemu sposobowi pracy (te same usługi w różne dni z różnych miejsc, online z gabinetu); rozwiązuje pytanie, gdzie prowadzący jest danego dnia.
 - **Rozważane alternatywy:** miejsce i forma w ofercie; grafik osoby lub oferty; nazwane grafiki niezależne od profili.
 - **Koszt / konsekwencje:** rezerwacja zapisuje wybraną formę i miejsce (R-007). Zmiana miejsca prowadzenia spotkań (przeprowadzka, R-009) to teraz zmiana przedziałów grafiku — łączy się z otwartą kwestią „zmiana grafiku a istniejące rezerwacje” (częściowo rozstrzygają R-009 i R-041).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący potrzebują jednego przedziału z kilkoma miejscami (ograniczenie ofert do miejsca — R-016).
 - **Powiązane pojęcia i wpisy:** Grafik, Przedział dostępności, Forma spotkania, Miejsce spotkania, Wolny termin, R-010, R-016
 - **Status wpisu:** aktualny
 
@@ -140,7 +140,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** w każdej chwili osoba jest co najwyżej w jednym przedziale, więc wiadomo, gdzie i w jakiej formie prowadzi spotkania.
 - **Rozważane alternatywy:** nakładające się grafiki chronione wyłącznie wspólną zajętością.
 - **Koszt / konsekwencje:** dodanie lub kopiowanie przedziału może zostać odrzucone z powodu przedziału innego profilu.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** osoba chce w tym samym czasie mieć przedziały w dwóch profilach i przyjąć to, co ktoś zarezerwuje pierwszy.
 - **Powiązane pojęcia i wpisy:** Przedział dostępności, Grafik, Kopiowanie grafiku, R-010, R-011
 - **Status wpisu:** aktualny
 
@@ -151,7 +151,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** odwiedzający szuka osoby; kilka kart tej samej osoby byłoby mylące.
 - **Rozważane alternatywy:** osobna karta dla każdego profilu.
 - **Koszt / konsekwencje:** karta prowadzącego może grupować oferty według profili lub profesji.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** odwiedzający mylą oferty różnych profili jednej osoby na jednej karcie.
 - **Powiązane pojęcia i wpisy:** Odwiedzający, Prowadzący, Profil zawodowy, Wolny termin, R-010
 - **Status wpisu:** aktualny
 
@@ -162,7 +162,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** prowadzący najlepiej zna swoje dojazdy; brak dodatkowej reguły w systemie.
 - **Rozważane alternatywy:** automatyczny czas przejazdu między miejscami.
 - **Koszt / konsekwencje:** możliwe rezerwacje „Mokotów do 15:00, Wilanów od 15:00”.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący często anulują rezerwacje, bo nie zdążą dojechać.
 - **Powiązane pojęcia i wpisy:** Przedział dostępności, Miejsce spotkania, R-015
 - **Status wpisu:** aktualny
 
@@ -173,7 +173,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** prowadzący potrzebuje przerwy między spotkaniami w tym samym przedziale, różnej dla różnych usług (np. terapia 50 + 10, masaż 60 + 15).
 - **Rozważane alternatywy:** brak przerw (sztucznie wydłużony czas trwania); jedna przerwa dla profilu lub osoby; rozpoczęcia tylko co ustalony odstęp; ręczne dzielenie przedziałów.
 - **Koszt / konsekwencje:** nowe rozróżnienie: czas spotkania a czas zajętości.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący potrzebują różnej przerwy zależnie od miejsca albo pory.
 - **Powiązane pojęcia i wpisy:** Czas trwania, Przerwa po spotkaniu, Zajętość, Kolizja, Wolny termin, R-007, R-017
 - **Status wpisu:** aktualny
 
@@ -202,10 +202,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Treść:** Przedział dostępności to odcinek od chwili rozpoczęcia do chwili zakończenia i może przechodzić przez północ (np. 22:00–05:00). „Dzień” nie występuje w regułach — służy tylko do wyświetlania (każdy widzi godziny w swojej strefie) i do kopiowania grafiku, gdzie liczy się dzień w strefie prowadzącego.
 - **Powód:** północ zależy od strefy czasowej patrzącego — spotkanie 23:30–01:00 w Polsce to 17:30–19:00 jednego dnia w Nowym Jorku. Reguła „spotkanie nie przechodzi przez północ” nie miałaby jednego znaczenia.
 - **Rozważane alternatywy:** podział przedziału o północy (spotkania przez północ niemożliwe); podział z sąsiednimi przedziałami o tym samym miejscu i formach traktowanymi jako ciągłe.
-- **Koszt / konsekwencje:** kopiowanie grafiku musi ustalić dzień w strefie prowadzącego; przy zmianie czasu skopiowany przedział nocny może trwać godzinę dłużej lub krócej — otwarte w kwestii stref czasowych (krok 5).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Koszt / konsekwencje:** kopiowanie grafiku musi ustalić dzień w strefie prowadzącego; przy zmianie czasu skopiowany przedział nocny może trwać godzinę dłużej lub krócej — rozstrzygnięte w R-070.
+- **Warunek ponownego rozważenia:** brak przewidywanego — podstawowa decyzja modelu; wraca razem ze strefami czasowymi (R-069).
 - **Powiązane pojęcia i wpisy:** Przedział dostępności, Kopiowanie grafiku, Wolny termin, R-011
-- **Status wpisu:** aktualny
+- **Status wpisu:** aktualny; strefa do wyświetlania i kopiowania — R-069 (czas polski)
 
 ### R-019: Krok rozpoczęć ustawiany w ofercie
 
@@ -214,7 +214,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** czas zajętości różni się między ofertami; prowadzący dostaje elastyczność, a wartość domyślna układa spotkania jedno po drugim bez dziur.
 - **Rozważane alternatywy:** stały krok dla całego systemu (np. 15 min); krok zawsze równy czasowi zajętości; rozpoczęcia dopasowane do końca istniejących rezerwacji.
 - **Koszt / konsekwencje:** przy różnych ofertach w jednym przedziale mogą powstawać dziury — prowadzący wpływa na nie krokiem. Krok większy niż czas zajętości działa jak dodatkowa przerwa — drugi sposób na przerwę, warto to pokazać prowadzącemu.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący nie rozumieją kroku albo przez niego powstają dziury w grafiku.
 - **Powiązane pojęcia i wpisy:** Krok rozpoczęć, Wolny termin, Czas trwania, Przerwa po spotkaniu, R-015, R-017
 - **Status wpisu:** aktualny; doprecyzowany przez R-056 — domyślny krok przelicza się razem z czasem zajętości
 
@@ -225,7 +225,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** działa dla każdego kroku, także nieokrągłego (np. 105 min); prowadzący, który chce okrągłych godzin, ustawia przedział od pełnej godziny.
 - **Rozważane alternatywy:** liczenie od pełnych godzin zegara — „ładne” godziny, ale część przedziału przepada, a przy krokach niedzielących godziny kandydaci są nieprzewidywalni.
 - **Koszt / konsekwencje:** godziny rozpoczęć zależą od tego, jak prowadzący ustawi początek przedziału.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący chcą „ładnych” godzin rozpoczęć niezależnie od początku przedziału.
 - **Powiązane pojęcia i wpisy:** Krok rozpoczęć, Przedział dostępności, Wolny termin, R-019
 - **Status wpisu:** aktualny
 
@@ -236,7 +236,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** przerwa oddziela spotkanie od kolejnego; po ostatnim spotkaniu w przedziale nie ma czego oddzielać.
 - **Rozważane alternatywy:** cały czas zajętości mieści się w przedziale — jedna reguła, ale ostatnie rozpoczęcie wypada wcześniej.
 - **Koszt / konsekwencje:** przedział 12:00–15:00 przy konsultacji 50 + 10 pozwala na rozpoczęcie o 14:10. Gdy bezpośrednio po nim zaczyna się inny przedział (np. 15:00–18:00 online), rezerwacja na 15:00 zostanie odrzucona przez kolizję z przerwą do 15:10 — przerwa chroni także na granicy przedziałów.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący zgłaszają, że przerwa po ostatnim spotkaniu wypada poza ich czasem pracy.
 - **Powiązane pojęcia i wpisy:** Przerwa po spotkaniu, Przedział dostępności, Wolny termin, Kolizja, R-015, R-017
 - **Status wpisu:** aktualny
 
@@ -255,7 +255,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Jeśli w chwili złożenia rezerwacji termin nie jest już wolny, Nestumi nie tworzy rezerwacji — ani w stanie „odrzucona”, ani żadnym innym. Uczestnik dostaje informację, że termin jest zajęty.
-- **Powód:** do uzupełnienia
+- **Powód:** nieudana próba to nie ustalenie między dwiema stronami; nikt w v1 nie potrzebuje jej historii, a rezerwacja ma tylko dwa stany (R-064).
 - **Rozważane alternatywy:** rezerwacja w stanie „odrzucona”.
 - **Koszt / konsekwencje:** brak historii nieudanych prób. Razem z automatycznym potwierdzeniem oznacza, że każda istniejąca rezerwacja powstaje od razu jako potwierdzona — do sprawdzenia przy cyklu życia rezerwacji (krok 4).
 - **Warunek ponownego rozważenia:** potrzeba analizy nieudanych prób albo ręczna akceptacja prowadzącego.
@@ -266,7 +266,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Oferta ma tylko przerwę po spotkaniu (R-015). Przerwy przed spotkaniem nie ma.
-- **Powód:** do uzupełnienia
+- **Powód:** przerwa po spotkaniu wystarcza, żeby oddzielić dwa spotkania; czas na przygotowanie przed pierwszym daje początek przedziału. Jedno pole mniej i jedna reguła zajętości.
 - **Rozważane alternatywy:** przerwa przed i po spotkaniu, ustawiane osobno w ofercie.
 - **Koszt / konsekwencje:** czas na przygotowanie przed pierwszym spotkaniem w przedziale prowadzący zapewnia, ustawiając początek przedziału; między spotkaniami wystarcza przerwa po poprzednim.
 - **Warunek ponownego rozważenia:** usługi wymagające przygotowania tuż przed spotkaniem, którego nie da się zapewnić przerwą po poprzednim.
@@ -277,10 +277,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Uczestnik rezerwacji nie może być prowadzącym tej samej oferty.
-- **Powód:** do uzupełnienia
+- **Powód:** rezerwacja to ustalenie między dwiema osobami, więc z samym sobą nie ma sensu; do blokowania czasu służy grafik.
 - **Rozważane alternatywy:** pozwolić — np. jako sposób blokowania sobie czasu.
 - **Koszt / konsekwencje:** prowadzący, który chce zablokować czas, robi to przez grafik, nie przez rezerwację.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący muszą rezerwować u siebie w imieniu klienta bez konta.
 - **Powiązane pojęcia i wpisy:** Uczestnik, Prowadzący, Rezerwacja
 - **Status wpisu:** aktualny
 
@@ -500,7 +500,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** część w przeszłości i tak nie daje wolnych terminów; ścisła reguła odrzucałaby przedziały poprawne w chwili wpisywania (formularz otwarty o 9:58, zapis o 10:01).
 - **Rozważane alternatywy:** odrzucać każdy przedział, który zaczyna się w przeszłości.
 - **Koszt / konsekwencje:** w grafiku zostają przedziały z częścią w przeszłości. Część w przeszłości nie daje wolnych terminów, bo wolny termin zaczyna się w przyszłości (definicja Wolnego terminu w słowniku).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** pojawi się potrzeba wpisywania historii, np. przeniesienia starego grafiku.
 - **Powiązane pojęcia i wpisy:** Przedział dostępności, Wolny termin, R-018, R-044
 - **Status wpisu:** aktualny
 
@@ -530,10 +530,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Grafik profilu zawodowego ustawia tylko osoba, do której należy ten profil (UC-11). Próba dodania przedziału do grafiku cudzego profilu jest odrzucana.
-- **Powód:** do uzupełnienia
+- **Powód:** grafik określa, kiedy prowadzący pracuje, i zobowiązuje go wobec uczestników — może o tym decydować tylko on.
 - **Rozważane alternatywy:** osoba upoważniona przez prowadzącego, np. recepcja gabinetu (poza v1).
-- **Koszt / konsekwencje:** do uzupełnienia
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Koszt / konsekwencje:** prowadzący nie może przekazać ustawiania grafiku innej osobie, np. recepcji; robi to sam (poza v1).
+- **Warunek ponownego rozważenia:** prowadzący chcą przekazać grafik recepcji albo asystentowi.
 - **Powiązane pojęcia i wpisy:** Grafik, Profil zawodowy, Przedział dostępności, Prowadzący, R-011, R-027
 - **Status wpisu:** aktualny
 
@@ -544,7 +544,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Powód:** uczestnik nie odróżnia formy przedziału od formy oferty, a zmianę formy oferty obsługuje już R-047; ogólne „termin nie jest już dostępny” myli, bo wt 12:00 nadal jest na liście. Forma stacjonarna oznacza inne miejsce, więc system nie wybiera jej za uczestnika.
 - **Rozważane alternatywy:** komunikat z R-037 („termin nie jest już dostępny”); komunikat z R-047 („warunki oferty się zmieniły”); powrót do podsumowania z automatycznie wybraną inną formą.
 - **Koszt / konsekwencje:** kolejny powód odmowy i kolejny komunikat przy złożeniu; system musi wiedzieć, jaką formę uczestnik wybrał. Gdy naraz zachodzi kilka powodów odmowy, potrzebna jest kolejność komunikatów (pytanie „dwa naraz” w „Do rozstrzygnięcia”).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** uczestnicy często wracają do wyboru terminu z tego powodu — wtedy rozważyć automatyczny wybór innej formy.
 - **Powiązane pojęcia i wpisy:** Forma spotkania, Przedział dostępności, Wolny termin, Złożenie rezerwacji, R-011, R-023, R-037, R-047
 - **Status wpisu:** aktualny
 
@@ -552,10 +552,10 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Gdy prowadzący wycofuje opublikowaną ofertę (UC-10), istniejące rezerwacje w tej ofercie zostają bez zmian, a kolejnych rezerwacji na tę ofertę nie da się złożyć.
-- **Powód:** (propozycja Claude) rezerwacja jest zobowiązaniem obu stron, a każda zmiana istniejącej rezerwacji to osobna, świadoma czynność, nie skutek zmiany oferty — tak samo jak przy edycji (R-007). Prowadzący, który chce odwołać spotkania, anuluje je (UC-4).
-- **Rozważane alternatywy:** (propozycja Claude) wycofanie anuluje wszystkie przyszłe rezerwacje oferty; wycofanie niemożliwe, dopóki oferta ma przyszłe rezerwacje.
-- **Koszt / konsekwencje:** (propozycja Claude) uczestnik ma rezerwację na ofertę, której nie ma już w katalogu; jej szczegóły pochodzą z warunków zapisanych w rezerwacji (R-007). Prowadzący, który kończy działalność, musi osobno anulować rezerwacje i usunąć przedziały (R-041). Stany oferty (szkic, opublikowana, wycofana) — cykl życia w kroku 4.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Powód:** rezerwacja jest zobowiązaniem obu stron, a każda zmiana istniejącej rezerwacji to osobna, świadoma czynność, nie skutek zmiany oferty — tak samo jak przy edycji (R-007). Prowadzący, który chce odwołać spotkania, anuluje je (UC-4).
+- **Rozważane alternatywy:** wycofanie anuluje wszystkie przyszłe rezerwacje oferty; wycofanie niemożliwe, dopóki oferta ma przyszłe rezerwacje.
+- **Koszt / konsekwencje:** uczestnik ma rezerwację na ofertę, której nie ma już w katalogu; jej szczegóły pochodzą z warunków zapisanych w rezerwacji (R-007). Prowadzący, który kończy działalność, musi osobno anulować rezerwacje i usunąć przedziały (R-041). Stany oferty (szkic, opublikowana, wycofana) — cykl życia w kroku 4.
+- **Warunek ponownego rozważenia:** prowadzący chcą przy wycofaniu anulować wszystkie rezerwacje oferty naraz (por. R-059).
 - **Powiązane pojęcia i wpisy:** Oferta, Rezerwacja, Anulowanie, R-006, R-007, R-041
 - **Status wpisu:** aktualny
 
@@ -563,16 +563,16 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 - **Rodzaj:** Decyzja
 - **Treść:** Jeśli między podsumowaniem a złożeniem rezerwacji prowadzący wycofał ofertę, rezerwacja nie powstaje (R-023). Uczestnik widzi informację, że oferta została wycofana, i może wrócić do katalogu z filtrami, których używał (lista może być pusta). Gdy nie używał filtrów (np. przyszedł z linku), wraca do całego katalogu. Filtry są pamiętane także po zalogowaniu w trakcie (rozszerza R-005). Przykład: Ola czyta podsumowanie jogi u Anny na wt 12:00, w tym czasie Anna wycofuje ofertę — Ola po złożeniu rezerwacji dostaje odmowę z informacją o wycofaniu i wraca do katalogu z filtrem „joga online”.
-- **Powód:** (propozycja Claude) oferty nie ma już w katalogu, więc powrót do wyboru terminu tej oferty (jak w R-037) prowadziłby donikąd; filtry pozwalają od razu szukać podobnej oferty.
-- **Rozważane alternatywy:** (propozycja Claude) ogólna informacja „termin nie jest już dostępny” i powrót do wyboru terminu (R-037); powrót do katalogu bez filtrów.
-- **Koszt / konsekwencje:** (propozycja Claude) kolejny powód odmowy i kolejny komunikat przy złożeniu; system pamięta filtry uczestnika, także przez logowanie. Kolejność komunikatów przy kilku powodach naraz — pytanie „dwa naraz” w „Do rozstrzygnięcia”. Po czym można filtrować — otwarte (krok 5 albo później).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Powód:** oferty nie ma już w katalogu, więc powrót do wyboru terminu tej oferty (jak w R-037) prowadziłby donikąd; filtry pozwalają od razu szukać podobnej oferty.
+- **Rozważane alternatywy:** ogólna informacja „termin nie jest już dostępny” i powrót do wyboru terminu (R-037); powrót do katalogu bez filtrów.
+- **Koszt / konsekwencje:** kolejny powód odmowy i kolejny komunikat przy złożeniu; system pamięta filtry uczestnika, także przez logowanie. Kolejność komunikatów przy kilku powodach naraz — pytanie „dwa naraz” w „Do rozstrzygnięcia”. Filtry katalogu — R-073.
+- **Warunek ponownego rozważenia:** zmienią się filtry katalogu (R-073).
 - **Powiązane pojęcia i wpisy:** Oferta, Złożenie rezerwacji, Anonimowy odwiedzający, R-005, R-023, R-037, R-050
 - **Status wpisu:** aktualny
 
 ### R-052: Rezerwacja własnej oferty odrzucana dopiero przy złożeniu
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Osoba, która próbuje zarezerwować własną ofertę, dostaje odmowę przy sprawdzeniu po złożeniu rezerwacji (UC-3, 5c). Wybór oferty i terminu nie jest wcześniej blokowany; rozszerzenie 1a znika.
 - **Powód:** katalog jest taki sam dla wszystkich (R-046), a sprawdzenie w kroku 5 i tak musi istnieć; jedno miejsce odmowy to jedna informacja.
 - **Rozważane alternatywy:** odmowa już przy wyborze oferty (1a) i drugi raz przy złożeniu (5c).
@@ -583,29 +583,29 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 ### R-053: Świadome ponowne złożenie to nowe złożenie
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Gdy osoba po zobaczeniu potwierdzenia wraca do wyboru terminu i jeszcze raz składa rezerwację na ten sam czas, jest to nowe złożenie: rezerwacja nie powstaje z powodu jej własnej kolizji (UC-3, 5b; R-037). Odpowiedź o tej samej rezerwacji (UC-3, 4b) dotyczy tylko tego samego złożenia wysłanego ponownie (podwójne kliknięcie, ponowienie przez przeglądarkę).
 - **Powód:** świadomy powrót do wyboru terminu to nowa czynność; traktowanie go jak powtórzenia ukryłoby przed osobą, że już ma tę rezerwację.
 - **Rozważane alternatywy:** traktować każde złożenie na ten sam czas przez tę samą osobę jako powtórzenie.
 - **Koszt / konsekwencje:** system musi odróżniać ponowione wysłanie tego samego złożenia od nowego złożenia (sposób — etap 7).
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** etap 7 pokaże, że odróżnienie ponowienia od nowego złożenia jest zbyt kosztowne.
 - **Powiązane pojęcia i wpisy:** Złożenie rezerwacji, Kolizja, R-036, R-037
 - **Status wpisu:** aktualny
 
 ### R-054: Kolejność informacji przy kilku powodach odmowy naraz
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Gdy przy złożeniu rezerwacji zachodzi kilka powodów odmowy, uczestnik widzi jedną informację, w kolejności: oferta wycofana (R-051), zmienione warunki oferty (R-047), własna kolizja uczestnika (R-037), forma nie jest już możliwa (R-049), termin nie jest już dostępny (R-037). Przykład: Tomek zajął wt 12:00, a Ola ma wtedy inną rezerwację — Ola widzi, że ma wtedy rezerwację.
 - **Powód:** najpierw powody dotyczące całej oferty, bo dotyczą każdego kolejnego wyboru; potem własna kolizja, której nie naprawi zmiana formy; na końcu ogólna informacja. Miejsca R-049 i R-051 w kolejności dodał Claude przy zapisie, bo te wpisy powstały po propozycji.
 - **Rozważane alternatywy:** kilka informacji naraz; dowolna kolejność.
 - **Koszt / konsekwencje:** uczestnik może dostać drugą odmowę z innego powodu przy kolejnej próbie.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** uczestnicy dostają kolejne odmowy przy kolejnych próbach — wtedy pokazywać wszystkie powody naraz.
 - **Powiązane pojęcia i wpisy:** Złożenie rezerwacji, R-037, R-047, R-049, R-051
 - **Status wpisu:** aktualny
 
 ### R-055: Brak limitu rezerwacji jednej osoby w v1
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** W v1 osoba może mieć dowolnie wiele rezerwacji, także u jednego prowadzącego.
 - **Powód:** w v1 nie ma płatności; dwóch rezerwacji w tym samym czasie i tak nie da się mieć (R-036), a prowadzący może anulować (UC-4).
 - **Rozważane alternatywy:** limit rezerwacji na osobę albo na osobę u jednego prowadzącego.
@@ -616,18 +616,18 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 ### R-056: Domyślny krok rozpoczęć przelicza się z czasem zajętości
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Dopóki prowadzący nie ustawi własnego kroku rozpoczęć, krok równa się aktualnemu czasowi zajętości oferty i zmienia się razem z czasem trwania lub przerwą (np. przerwa 15 → 30 min przy 60 min zajęć: krok 75 → 90 min). Jeśli przez to wybrany termin przestał być kandydatem, obowiązuje R-037 (krok jest niewidoczny dla uczestnika, R-047).
 - **Powód:** R-019 mówi, że domyślnie krok równa się czasowi zajętości; stały krok 75 przy zajętości 90 dawałby kandydatów kolidujących z poprzednim spotkaniem.
 - **Rozważane alternatywy:** krok zapisany raz przy tworzeniu oferty.
 - **Koszt / konsekwencje:** zmiana przerwy przesuwa godziny rozpoczęć widoczne w katalogu.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący są zaskoczeni, że godziny rozpoczęć zmieniają się po zmianie przerwy.
 - **Powiązane pojęcia i wpisy:** Krok rozpoczęć, Przerwa po spotkaniu, R-019, R-020, R-037, R-047
 - **Status wpisu:** aktualny
 
 ### R-057: Brak minimalnego wyprzedzenia przy rezerwacji w v1
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Wolnym terminem jest każdy termin, który zaczyna się w przyszłości (słownik: Wolny termin), także za minutę. Dotyczy to też czasu zwolnionego tuż przed spotkaniem przez anulowanie.
 - **Powód:** spójne z R-043, gdzie wyprzedzenie przy anulowaniu odrzucono.
 - **Rozważane alternatywy:** minimalne wyprzedzenie, np. 1 h albo 24 h, ustawiane w ofercie lub dla całego systemu.
@@ -638,18 +638,18 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 ### R-058: Szczegóły anulowanej rezerwacji widzą nadal obie strony
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Po anulowaniu uczestnik i prowadzący nadal widzą szczegóły rezerwacji; nikt inny ich nie widzi.
 - **Powód:** rezerwacja zostaje w historii (słownik: Rezerwacja), a reguła „szczegóły widzą tylko prowadzący i uczestnik” nie zależy od stanu rezerwacji.
 - **Rozważane alternatywy:** po anulowaniu tylko informacja o anulowaniu, bez szczegółów.
-- **Koszt / konsekwencje:** do uzupełnienia
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Koszt / konsekwencje:** szczegóły anulowanych rezerwacji trzeba przechowywać, a listy rezerwacji obu stron rosną o anulowane.
+- **Warunek ponownego rozważenia:** przepisy o ochronie danych albo prośby stron wymagają ukrywania szczegółów po anulowaniu.
 - **Powiązane pojęcia i wpisy:** Rezerwacja, Anulowanie, R-042
 - **Status wpisu:** aktualny
 
 ### R-059: W v1 anulowanie tylko pojedynczo
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** W v1 prowadzący i uczestnik anulują rezerwacje pojedynczo (UC-4); nie ma anulowania wielu rezerwacji naraz.
 - **Powód:** R-042 wymaga pokazania szczegółów i zatwierdzenia każdej rezerwacji; kilkanaście zatwierdzeń to akceptowalny koszt v1.
 - **Rozważane alternatywy:** anulowanie wszystkich rezerwacji w wybranym dniu lub okresie.
@@ -660,29 +660,29 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 ### R-060: Zapisujemy, kto anulował rezerwację
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Anulowana rezerwacja zapisuje, kto ją anulował: uczestnik czy prowadzący. Obie strony widzą to na swoich listach rezerwacji.
 - **Powód:** druga strona widzi anulowanie na liście (UC-4, wynik), a bez powiadomień (R-038) to jedyna informacja, czy anulowała ona, czy druga strona. Skutek anulowania się nie zmienia (R-041).
 - **Rozważane alternatywy:** nie zapisywać, kto anulował.
-- **Koszt / konsekwencje:** do uzupełnienia
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Koszt / konsekwencje:** rezerwacja przechowuje jedną informację więcej, a obie strony widzą, kto anulował, także wtedy, gdy ta osoba wolałaby tego nie pokazywać.
+- **Warunek ponownego rozważenia:** pojawi się potrzeba zapisywania powodu anulowania albo pełnej historii zmian.
 - **Powiązane pojęcia i wpisy:** Anulowanie, R-038, R-041, R-042, R-043
 - **Status wpisu:** aktualny
 
 ### R-061: Godziny grafiku w strefie z konta prowadzącego
 
-- **Rodzaj:** Założenie (propozycja Claude przyjęta 2026-11-29; wracamy w kroku 5)
+- **Rodzaj:** Założenie
 - **Treść:** Prowadzący wpisuje i widzi godziny przedziałów w strefie czasowej ustawionej na swoim koncie, nie w strefie urządzenia. Podróż nie przesuwa grafiku.
 - **Powód:** kopiowanie liczy dzień w strefie prowadzącego (R-018), więc potrzebna jest jedna stała strefa.
 - **Rozważane alternatywy:** strefa urządzenia, z którego prowadzący akurat korzysta.
 - **Koszt / konsekwencje:** prowadzący w podróży musi pamiętać, że grafik jest w strefie z konta. Pełne zasady stref i zmiany czasu — krok 5.
 - **Warunek ponownego rozważenia:** krok 5 (strefy czasowe).
 - **Powiązane pojęcia i wpisy:** Grafik, Przedział dostępności, Kopiowanie grafiku, R-018
-- **Status wpisu:** aktualny
+- **Status wpisu:** zastąpiony przez R-069
 
 ### R-062: Brak limitu długości przedziału dostępności
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Przedział dostępności może trwać dowolnie długo, także przez kilka północy (np. pt 18:00 – pon 08:00).
 - **Powód:** R-018 nie ogranicza długości, a wolny termin i tak musi zmieścić się w przedziale i nie kolidować z zajętością.
 - **Rozważane alternatywy:** górny limit długości przedziału, np. 24 h.
@@ -693,12 +693,12 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 ### R-063: Zmiana i kopiowanie grafiku a istniejące rezerwacje
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-11-29)
+- **Rodzaj:** Decyzja
 - **Treść:** Zmiana lub usunięcie przedziału dostępności nie zmienia istniejących rezerwacji; przedział przestaje tylko dawać nowe wolne terminy. Rezerwacje prowadzący anuluje osobno (R-009, R-041). Kopiowanie grafiku na tydzień, w którym są już przedziały, działa jak dodawanie: wszystkie albo żaden (R-044); system pokazuje, które kopiowane przedziały się nakładają (R-012).
 - **Powód:** każda zmiana istniejącej rezerwacji to osobna, świadoma czynność (R-007, R-009); jedna zasada dodawania dla UC-11 i UC-13.
 - **Rozważane alternatywy:** usunięcie przedziału anuluje rezerwacje w nim; kopiowanie zapisuje tylko przedziały, które się nie nakładają.
 - **Koszt / konsekwencje:** rezerwacja może zostać poza przedziałem dostępności; jedno nakładanie blokuje całe kopiowanie. UC-12 i UC-13 nie mają jeszcze opisu.
-- **Warunek ponownego rozważenia:** do uzupełnienia
+- **Warunek ponownego rozważenia:** prowadzący zapominają anulować rezerwacje po usunięciu przedziału i zostają rezerwacje poza grafikiem.
 - **Powiązane pojęcia i wpisy:** Przedział dostępności, Grafik, Kopiowanie grafiku, Rezerwacja, R-009, R-012, R-041, R-044
 - **Status wpisu:** aktualny
 
@@ -715,7 +715,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 ### R-065: Rezerwacja nie ma stanów zależnych od czasu
 
-- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-12-06)
+- **Rodzaj:** Decyzja
 - **Treść:** Rezerwacja nie ma stanów „w trakcie” ani „zakończona”. To, czy spotkanie trwa albo się odbyło, system wylicza z dat i chwili obecnej. Zakaz anulowania po rozpoczęciu jest warunkiem przejścia (R-043), a nie osobnym stanem.
 - **Powód:** w v1 żadna czynność nie jest dozwolona w trakcie spotkania, a zabroniona po nim (ani odwrotnie), więc takie stany nie różniłyby się tym, co wolno. Zapisany stan zależny od zegara byłby nieprawdziwy, dopóki ktoś go nie przestawi.
 - **Rozważane alternatywy:** stany aktywna → w trakcie → zakończona, przestawiane przez system o godzinie rozpoczęcia i zakończenia.
@@ -726,11 +726,11 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 
 ### R-066: Stany oferty: szkic, opublikowana, wycofana
 
-- **Rodzaj:** Decyzja (powrót z wycofanej do opublikowanej — propozycja Claude przyjęta 2026-12-13)
+- **Rodzaj:** Decyzja
 - **Treść:** Prowadzący tworzy ofertę jako szkic w ramach swojego profilu. Szkic przechodzi w opublikowaną przez publikację, jeśli ma wypełnione wymagane dane. Opublikowaną prowadzący może wycofać (R-050), a wycofaną opublikować ponownie na tych samych warunkach. Edycja jest dozwolona w każdym stanie i go nie zmienia; w opublikowanej i wycofanej nie zmienia istniejących rezerwacji (R-007). Szkicu nie da się wycofać, bo nie ma go w katalogu.
 - **Powód:** wycofanie bywa tymczasowe (urlop, sezon) albo pomyłkowe, a prowadzący może poprawić ofertę przed ponowną publikacją. Szkic i wycofana różnią się tym, co wolno: szkic można usunąć, wycofanej nie (R-067).
 - **Rozważane alternatywy:** wycofana jako stan końcowy; odwracalny stan „schowana” obok końcowej „wycofanej”; nazwy szkic / aktywna / nieaktywna (nieaktywna = miękkie usunięcie); zakaz edycji opublikowanej oferty (najpierw wycofanie) — sprzeczny z R-007, R-047, R-056.
-- **Koszt / konsekwencje:** wycofane oferty zostają na liście prowadzącego (R-067). Nazwa „wycofana” zostaje, bo jest już w R-050, R-051, R-054; etykieta w interfejsie może być inna. Które dane są wymagane do publikacji — otwarte (krok 5).
+- **Koszt / konsekwencje:** wycofane oferty zostają na liście prowadzącego (R-067). Nazwa „wycofana” zostaje, bo jest już w R-050, R-051, R-054; etykieta w interfejsie może być inna. Dane wymagane do publikacji — R-071.
 - **Warunek ponownego rozważenia:** prowadzący chcą usuwać stare oferty z listy → stan archiwalny.
 - **Powiązane pojęcia i wpisy:** Oferta, R-006, R-007, R-047, R-050, R-051, R-056, R-067
 - **Status wpisu:** aktualny
@@ -752,9 +752,64 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Treść:** Przedział dostępności nie ma stanów: istnieje od dodania (UC-11) do usunięcia. Przyszły, trwający i miniony to fakty z dat, a to, że przedział jest zajęty, wynika z rezerwacji.
 - **Powód:** dozwolone czynności (zmiana, kopiowanie, usunięcie) nie zależą od sytuacji przedziału (R-049, R-059, R-063).
 - **Rozważane alternatywy:** stany przyszły / trwający / miniony.
-- **Koszt / konsekwencje:** czy wolno zmieniać lub usuwać przedział miniony albo trwający — otwarte (krok 5); jeśli nie, będzie to warunek czasowy na czynności, a nie stan.
+- **Koszt / konsekwencje:** zmiana i usunięcie przedziału minionego albo trwającego — warunek czasowy na czynności, a nie stan (R-072).
 - **Warunek ponownego rozważenia:** pojawi się czynność dozwolona tylko w jakiejś sytuacji przedziału.
 - **Powiązane pojęcia i wpisy:** Przedział dostępności, R-045, R-049, R-059, R-063
+- **Status wpisu:** aktualny; czynności zależą od dat — R-072
+
+### R-069: Jedna strefa czasowa w v1 — czas polski
+
+- **Rodzaj:** Decyzja — zastępuje R-061
+- **Treść:** W v1 wszyscy — prowadzący, uczestnik i anonimowy odwiedzający — wpisują i widzą godziny w czasie polskim, z dopiskiem „czas polski”. Strefy nie ustawia się na koncie ani na profilu. Przedział i rezerwacja to nadal odcinki od chwili do chwili (R-018); czas polski służy tylko do wpisywania i wyświetlania, a dzień przy kopiowaniu grafiku liczy się w czasie polskim.
+- **Powód:** prosty, łatwy do wyjaśnienia model v1, którego celem jest nauka. Znikają pytania o zmianę strefy na koncie, o strefę profilu albo konta i o strefę anonimowego odwiedzającego.
+- **Rozważane alternatywy:** strefa z konta prowadzącego (R-061); strefa ustawiana na profilu zawodowym; strefa urządzenia.
+- **Koszt / konsekwencje:** osoba za granicą (np. na spotkaniu online) sama przelicza godziny i może się pomylić; prowadzący spoza Polski nie ma sensownego grafiku — v1 jest w praktyce na Polskę. Późniejsze strefy to dodanie ustawienia (dotychczasowi użytkownicy dostają „Polska”) oraz zmiana wyświetlania i kopiowania, bez zmiany istniejących danych — pod warunkiem, że chwile są zapisane jednoznacznie, a nie jako godzina bez strefy (przypomnieć w etapie 4). Zmiana czasu przy kopiowaniu — R-070.
+- **Warunek ponownego rozważenia:** użytkownicy spoza Polski albo spotkania online z osobami z innych stref.
+- **Powiązane pojęcia i wpisy:** Grafik, Przedział dostępności, Kopiowanie grafiku, Wolny termin, R-018, R-061
+- **Status wpisu:** aktualny
+
+### R-070: Kopiowanie grafiku zachowuje godziny na zegarze, także przy zmianie czasu
+
+- **Rodzaj:** Decyzja
+- **Treść:** Skopiowany przedział ma te same godziny w czasie polskim (R-069) co przedział źródłowy. W noc zmiany czasu przedział trwa przez to godzinę krócej (marzec) albo dłużej (październik). Godzina, której tej nocy nie ma (np. 2:30 w marcu), przesuwa się na 3:00; godzina, która występuje dwa razy (np. 2:30 w październiku), oznacza jej pierwsze wystąpienie. Kopiowanie nie odrzuca takich przedziałów.
+- **Powód:** prowadzący ustawia grafik według zegara; kopia wygląda tak samo jak tydzień źródłowy. Odrzucanie przedziałów przy zasadzie „wszystkie albo żaden” (R-063) blokowałoby kopię całego tygodnia przez jeden przedział nocny.
+- **Rozważane alternatywy:** kopia zachowuje długość przedziału (w marcu 22:00–05:00 staje się 22:00–06:00); odrzucenie przedziałów obejmujących godzinę, której nie ma albo która jest dwa razy.
+- **Koszt / konsekwencje:** w tygodniu zmiany czasu grafik ma o godzinę mniej lub więcej czasu na rezerwacje. Spotkanie trwające w chwili zmiany wygląda na zegarze inaczej, niż trwa (np. godzinne spotkanie 1:30–3:30 w marcu) — model się zgadza, bo rezerwacja to odcinek od chwili do chwili (R-018), ale osoba może się zdziwić. Dotyczy tylko przedziałów obejmujących 2:00–3:00 w dwie niedziele w roku.
+- **Warunek ponownego rozważenia:** dodanie stref czasowych (R-069); zgłoszenia prowadzących, że grafik w tygodniu zmiany czasu się nie zgadza.
+- **Powiązane pojęcia i wpisy:** Kopiowanie grafiku, Przedział dostępności, R-018, R-063, R-069
+- **Status wpisu:** aktualny
+
+### R-071: Do publikacji wymagane są wszystkie dane oferty
+
+- **Rodzaj:** Decyzja
+- **Treść:** Szkic albo wycofaną ofertę można opublikować tylko wtedy, gdy ma wypełnione wszystkie dane: nazwę, rodzaj usługi, profesję, opis, czas trwania, co najmniej jedną formę spotkania i cenę. Charakter usługi, przerwa po spotkaniu i krok rozpoczęć są wypełnione od początku (R-030, R-015, R-019). „Wypełnione” znaczy: tekst nie jest pusty, czas trwania jest większy od 0, cena może wynosić 0 zł (spotkanie bezpłatne). Edycja opublikowanej oferty, która usunęłaby któreś z tych danych, jest odrzucana, a oferta zostaje bez zmian. Szkic i wycofana mogą być niekompletne.
+- **Powód:** jedna zasada do wyjaśnienia: oferta w katalogu jest zawsze kompletna. Osoba w katalogu i w podsumowaniu rezerwacji widzi wszystko, czego potrzebuje do decyzji.
+- **Rozważane alternatywy:** wymagana tylko część danych (np. bez opisu); usunięcie wymaganej danej automatycznie wycofuje ofertę — odrzucone, bo edycja nie zmienia stanu (R-066).
+- **Koszt / konsekwencje:** nie da się opublikować oferty z ceną „do ustalenia”. Zamiana jedynej formy w opublikowanej ofercie wymaga najpierw dodania nowej, potem usunięcia starej. Nowe pole oferty: nazwa.
+- **Warunek ponownego rozważenia:** prowadzący chcą publikować bez ceny; pojawią się dane naprawdę opcjonalne (np. zdjęcie).
+- **Powiązane pojęcia i wpisy:** Oferta, Rodzaj usługi, Charakter usługi, Profesja, Forma spotkania, Czas trwania, Przerwa po spotkaniu, Krok rozpoczęć, R-010, R-015, R-019, R-023, R-030, R-066
+- **Status wpisu:** aktualny
+
+### R-072: Miniony przedział jest tylko do odczytu; zmieniony spełnia warunki nowego
+
+- **Rodzaj:** Decyzja
+- **Treść:** Przedziału dostępności, który skończył się przed chwilą zapisu, nie da się zmienić ani usunąć. Trwający przedział można usunąć albo zmienić, jeśli po zmianie spełnia te same warunki co przy dodaniu — w szczególności nie leży w całości w przeszłości (R-045). Przykład: o 10:00 zmiana 8:00–17:00 na 8:00–12:00 jest dozwolona, na 8:00–9:00 odrzucona. Przyszły przedział można zmieniać i usuwać bez tego ograniczenia. To warunek czasowy na czynności, nie stan przedziału (R-068).
+- **Powód:** jedna reguła dla dodawania i zmiany — zmiana nie może stworzyć przedziału, którego nie dałoby się dodać. Usunięcia minionego przedziału nie dałoby się cofnąć, bo R-045 nie pozwala dodać go ponownie (np. utracony tydzień źródłowy do kopiowania grafiku).
+- **Rozważane alternatywy:** zmiana i usunięcie dozwolone zawsze, bo rezerwacje i tak się nie zmieniają (R-063) — niespójne z R-045, pomyłkowe usunięcie nieodwracalne; trwający przedział też tylko do odczytu — prowadzący, który zachoruje o 10:00, nie zamknie reszty dnia.
+- **Koszt / konsekwencje:** prowadzący nie usuwa starych przedziałów — zostają w grafiku jako historia. W trwającym przedziale można zmienić jego miniony początek (np. 8:00 → 7:00); nic to nie zmienia, bo wolne terminy zaczynają się w przyszłości.
+- **Warunek ponownego rozważenia:** prowadzący potrzebują sprzątania starych przedziałów.
+- **Powiązane pojęcia i wpisy:** Przedział dostępności, Grafik, Kopiowanie grafiku, Wolny termin, R-045, R-063, R-068, UC-12
+- **Status wpisu:** aktualny
+
+### R-073: Filtry katalogu w v1 — rodzaj usługi i forma spotkania
+
+- **Rodzaj:** Decyzja
+- **Treść:** Katalog w v1 ma dwa filtry: rodzaj usługi (jeden z zamkniętej listy, R-031, albo żaden) i forma spotkania (online, stacjonarnie albo dowolna). Oferta pasuje, gdy spełnia każdy wybrany filtr; przy formie wystarczy, że wybrana forma jest wśród form oferty. Prowadzący jest w wynikach, jeśli ma co najmniej jedną opublikowaną ofertę pasującą do filtrów; jego wolne terminy pochodzą tylko z pasujących ofert (R-013), a przy filtrze formy — tylko z terminów, w których ta forma jest możliwa. Bez filtrów katalog pokazuje wszystkich prowadzących z opublikowanymi ofertami. Gdy nic nie pasuje, katalog pokazuje informację o braku wyników, a filtry zostają. Przykład: filtr „joga, online” — Anna ma „Jogę indywidualną” (online lub stacjonarnie) i „Medytację” (online); jest w wynikach, a jej wolne terminy pochodzą tylko z jogi i tylko z przedziałów z formą online.
+- **Powód:** filtry wymienione w briefie (sekcja „Katalog ofert”); jedna zasada do wyjaśnienia: wszystkie wybrane filtry naraz.
+- **Rozważane alternatywy:** wybór kilku rodzajów naraz („lub” wewnątrz filtra); filtr po dacie — wymaga liczenia wolnych terminów w wyszukiwaniu; filtr po charakterze usługi — wynika z rodzaju (R-030).
+- **Koszt / konsekwencje:** nie da się filtrować po dacie, cenie, profesji ani mieście; filtr „stacjonarnie” bez lokalizacji jest mało przydatny; kto szuka dwóch rodzajów, przeszukuje katalog dwa razy.
+- **Warunek ponownego rozważenia:** etap 9 (wyszukiwanie w promieniu), etap 15 (wyszukiwanie tekstowe); użytkownicy szukają po dacie albo cenie.
+- **Powiązane pojęcia i wpisy:** Rodzaj usługi, Forma spotkania, Charakter usługi, Oferta, Wolny termin, Anonimowy odwiedzający, R-013, R-030, R-031, R-040, R-051, UC-1
 - **Status wpisu:** aktualny
 
 <!--

@@ -41,17 +41,12 @@ Usunięty szkic przestaje istnieć i nic po nim nie zostaje. Oferta nie ma stanu
 | Stan \ akcja | opublikowanie (prowadzący) | wycofanie (prowadzący) | usunięcie (prowadzący) | edycja (prowadzący) |
 | --- | --- | --- | --- | --- |
 | Szkic | → opublikowana [wypełnione wymagane dane] | niedozwolone, bo szkicu nie ma w katalogu, więc nie ma czego wycofać (R-006) | → koniec życia (oferta przestaje istnieć) | → szkic (bez zmian) |
-| Opublikowana | niedozwolone, bo oferta jest już opublikowana | → wycofana | niedozwolone, bo istniejące rezerwacje straciłyby punkt odniesienia w historii (R-006); zamiast tego można ofertę wycofać (R-050) | → opublikowana (bez zmian) — istniejące rezerwacje zachowują dawne warunki, nowe dostają nowe (R-007) |
+| Opublikowana | niedozwolone, bo oferta jest już opublikowana | → wycofana | niedozwolone, bo istniejące rezerwacje straciłyby punkt odniesienia w historii (R-006); zamiast tego można ofertę wycofać (R-050) | → opublikowana (bez zmian), jeśli wymagane dane zostają wypełnione (R-071); inaczej odrzucona — istniejące rezerwacje zachowują dawne warunki, nowe dostają nowe (R-007) |
 | Wycofana | → opublikowana [wypełnione wymagane dane] | niedozwolone, bo oferta jest już wycofana | niedozwolone, bo mogą do niej prowadzić istniejące rezerwacje — straciłyby punkt odniesienia w historii (R-006, R-050) | → wycofana (bez zmian) — można poprawić dane przed ponowną publikacją; istniejące rezerwacje bez zmian (R-007) |
 
 ## Przedział dostępności
 
-Przedział dostępności nie ma stanów (R-068). Istnieje od dodania (UC-11) do usunięcia, a to, czy wolno go zmienić, skopiować albo usunąć, nie zależy od jego sytuacji (R-049, R-059, R-063). To, czy przedział jest przyszły, trwający czy miniony, wynika z dat, a to, czy jest zajęty, z rezerwacji.
-
-## Otwarte (krok 5)
-
-- Które dane oferty są wymagane do publikacji? Od tego zależy warunek przejścia ze szkicu i z wycofanej do opublikowanej.
-- Czy wolno zmieniać albo usuwać przedział dostępności, który już minął albo właśnie trwa? R-045 mówi tylko o dodawaniu. Jeśli nie wolno, wystarczy warunek czasowy na czynności, bez nowego stanu.
+Przedział dostępności nie ma stanów (R-068). Istnieje od dodania (UC-11) do usunięcia, a to, czy wolno go zmienić albo usunąć, zależy tylko od dat: miniony jest tylko do odczytu, trwający po zmianie nie może leżeć w całości w przeszłości (R-072). To warunek czasowy, nie stan. To, czy przedział jest przyszły, trwający czy miniony, wynika z dat, a to, czy jest zajęty, z rezerwacji.
 
 ## Tablica
 

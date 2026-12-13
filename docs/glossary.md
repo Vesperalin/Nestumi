@@ -8,7 +8,7 @@ Wspólny język pierwszej wersji. Definicje bez odwołań do technologii. Zakres
 
 ### Oferta
 
-- **Definicja:** Przygotowany przez prowadzącego opis usługi, którą po publikacji można zarezerwować: rodzaj usługi, charakter usługi, profesja, w ramach której prowadzący ją realizuje, opis, czas trwania, przerwa po spotkaniu, krok rozpoczęć, możliwe formy spotkania oraz cena. Należy do jednego profilu zawodowego. Najpierw jest szkicem; po publikacji pojawia się w katalogu i można ją rezerwować.
+- **Definicja:** Przygotowany przez prowadzącego opis usługi, którą po publikacji można zarezerwować: nazwa, rodzaj usługi, charakter usługi, profesja, w ramach której prowadzący ją realizuje, opis, czas trwania, przerwa po spotkaniu, krok rozpoczęć, możliwe formy spotkania oraz cena. Należy do jednego profilu zawodowego. Najpierw jest szkicem; po publikacji pojawia się w katalogu i można ją rezerwować. Do publikacji muszą być wypełnione wszystkie dane (R-071).
 - **Nazwa w kodzie (EN):** Offer
 - **Przykład:** Anna w profilu „Joga” publikuje „Joga indywidualna, 60 min, stacjonarnie lub online, 150 zł” jako instruktorka jogi.
 - **To nie jest:** konkretna godzina ani wolny termin; to nie jest też profil prowadzącego.
@@ -175,7 +175,7 @@ Wspólny język pierwszej wersji. Definicje bez odwołań do technologii. Zakres
 
 ### Kopiowanie grafiku
 
-- **Definicja:** Jednorazowe utworzenie przedziałów dostępności na wybrane tygodnie na wzór wskazanego tygodnia.
+- **Definicja:** Jednorazowe utworzenie przedziałów dostępności na wybrane tygodnie na wzór wskazanego tygodnia, z tymi samymi godzinami w czasie polskim (R-070).
 - **Nazwa w kodzie (EN):** CopySchedule
 - **Przykład:** Anna kopiuje grafik z tygodnia 2–8 listopada na pięć kolejnych tygodni.
 - **To nie jest:** stała reguła cykliczna; nie tworzy rezerwacji.
