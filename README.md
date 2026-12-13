@@ -42,5 +42,6 @@ I use Claude Code as a reviewer, tutor and sparring partner, configured with pro
 | [glossary.md](docs/glossary.md) | Ubiquitous language of the domain |
 | [use-cases.md](docs/use-cases.md) | Key flows: booking, cancellation, setting availability |
 | [business-rules.md](docs/business-rules.md) | Business rules per use case, each with examples and violations (Example Mapping) |
+| [lifecycles.md](docs/lifecycles.md) | Object lifecycles: states, transitions and transition tables (booking, offer) |
 | [decisions.md](docs/decisions.md) | Decision log: decisions, assumptions, open questions |
 | [roadmap.md](docs/roadmap.md) | Learning roadmap: from domain modeling to deployment, performance and real-time |

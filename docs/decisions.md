@@ -76,7 +76,7 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Koszt / konsekwencje:** szkic można swobodnie edytować, bo nie ma rezerwacji. Propozycja: usuwać można tylko szkic — opublikowanej oferty nie, bo rezerwacje straciłyby punkt odniesienia w historii. Pełny cykl życia oferty — krok 4.
 - **Warunek ponownego rozważenia:** do uzupełnienia
 - **Powiązane pojęcia i wpisy:** Oferta, Publikacja, R-007
-- **Status wpisu:** aktualny
+- **Status wpisu:** aktualny; cykl życia oferty: R-066, propozycja o usuwaniu przyjęta w R-067
 
 ### R-007: Rezerwacja zapisuje warunki oferty z chwili złożenia
 
@@ -700,6 +700,61 @@ Wpisów nie usuwam: zmieniona decyzja dostaje nowy wpis, a stary oznaczam jako z
 - **Koszt / konsekwencje:** rezerwacja może zostać poza przedziałem dostępności; jedno nakładanie blokuje całe kopiowanie. UC-12 i UC-13 nie mają jeszcze opisu.
 - **Warunek ponownego rozważenia:** do uzupełnienia
 - **Powiązane pojęcia i wpisy:** Przedział dostępności, Grafik, Kopiowanie grafiku, Rezerwacja, R-009, R-012, R-041, R-044
+- **Status wpisu:** aktualny
+
+### R-064: Rezerwacja ma dwa stany: aktywna i anulowana
+
+- **Rodzaj:** Decyzja
+- **Treść:** Rezerwacja powstaje od razu jako aktywna: uczestnik ją składa, a Nestumi potwierdza, jeśli w chwili złożenia termin jest nadal wolny. Nie ma rezerwacji niepotwierdzonej ani stanu „w trakcie składania” — nieudana próba niczego nie tworzy (R-023). Aktywna przechodzi w anulowaną przez anulowanie uczestnika lub prowadzącego przed rozpoczęciem spotkania (R-041, R-043). Anulowana jest stanem końcowym (R-042). Nazwa „aktywna” jak w słowniku (Zajętość) i w R-043.
+- **Powód:** potwierdzenie jest automatyczne i natychmiastowe (słownik: Potwierdzenie), więc stan pośredni niczego by nie zmieniał w tym, co wolno zrobić.
+- **Rozważane alternatywy:** stan „złożona” / niepotwierdzona między złożeniem a potwierdzeniem; nazwa „potwierdzona” (słowo niejednoznaczne według słownika).
+- **Koszt / konsekwencje:** ręczna akceptacja prowadzącego (poza v1) będzie wymagała nowego stanu przed aktywną. Ponowne złożenie na ten sam czas nie zmienia istniejącej rezerwacji, tylko kończy się odmową nowej (R-053).
+- **Warunek ponownego rozważenia:** ręczna akceptacja prowadzącego albo płatność przed potwierdzeniem.
+- **Powiązane pojęcia i wpisy:** Rezerwacja, Złożenie rezerwacji, Potwierdzenie, Anulowanie, R-023, R-041, R-042, R-043, R-053, R-065
+- **Status wpisu:** aktualny
+
+### R-065: Rezerwacja nie ma stanów zależnych od czasu
+
+- **Rodzaj:** Decyzja (propozycja Claude przyjęta 2026-12-06)
+- **Treść:** Rezerwacja nie ma stanów „w trakcie” ani „zakończona”. To, czy spotkanie trwa albo się odbyło, system wylicza z dat i chwili obecnej. Zakaz anulowania po rozpoczęciu jest warunkiem przejścia (R-043), a nie osobnym stanem.
+- **Powód:** w v1 żadna czynność nie jest dozwolona w trakcie spotkania, a zabroniona po nim (ani odwrotnie), więc takie stany nie różniłyby się tym, co wolno. Zapisany stan zależny od zegara byłby nieprawdziwy, dopóki ktoś go nie przestawi.
+- **Rozważane alternatywy:** stany aktywna → w trakcie → zakończona, przestawiane przez system o godzinie rozpoczęcia i zakończenia.
+- **Koszt / konsekwencje:** ze stanu nie widać, czy spotkanie minęło — podział na nadchodzące i minione liczy się z dat. Stan „zakończona” można dodać później i uzupełnić wstecz z dat, bo nic nie ginie.
+- **Warunek ponownego rozważenia:** pojawi się czynność po spotkaniu albo skutek jego zakończenia: oznaczenie nieobecności, ocena, płatność lub rozliczenie po wizycie.
+- **Powiązane pojęcia i wpisy:** Rezerwacja, R-038, R-043, R-064
+- **Status wpisu:** aktualny
+
+### R-066: Stany oferty: szkic, opublikowana, wycofana
+
+- **Rodzaj:** Decyzja (powrót z wycofanej do opublikowanej — propozycja Claude przyjęta 2026-12-13)
+- **Treść:** Prowadzący tworzy ofertę jako szkic w ramach swojego profilu. Szkic przechodzi w opublikowaną przez publikację, jeśli ma wypełnione wymagane dane. Opublikowaną prowadzący może wycofać (R-050), a wycofaną opublikować ponownie na tych samych warunkach. Edycja jest dozwolona w każdym stanie i go nie zmienia; w opublikowanej i wycofanej nie zmienia istniejących rezerwacji (R-007). Szkicu nie da się wycofać, bo nie ma go w katalogu.
+- **Powód:** wycofanie bywa tymczasowe (urlop, sezon) albo pomyłkowe, a prowadzący może poprawić ofertę przed ponowną publikacją. Szkic i wycofana różnią się tym, co wolno: szkic można usunąć, wycofanej nie (R-067).
+- **Rozważane alternatywy:** wycofana jako stan końcowy; odwracalny stan „schowana” obok końcowej „wycofanej”; nazwy szkic / aktywna / nieaktywna (nieaktywna = miękkie usunięcie); zakaz edycji opublikowanej oferty (najpierw wycofanie) — sprzeczny z R-007, R-047, R-056.
+- **Koszt / konsekwencje:** wycofane oferty zostają na liście prowadzącego (R-067). Nazwa „wycofana” zostaje, bo jest już w R-050, R-051, R-054; etykieta w interfejsie może być inna. Które dane są wymagane do publikacji — otwarte (krok 5).
+- **Warunek ponownego rozważenia:** prowadzący chcą usuwać stare oferty z listy → stan archiwalny.
+- **Powiązane pojęcia i wpisy:** Oferta, R-006, R-007, R-047, R-050, R-051, R-056, R-067
+- **Status wpisu:** aktualny
+
+### R-067: Usunąć można tylko szkic oferty
+
+- **Rodzaj:** Decyzja (przyjmuje propozycję z R-006)
+- **Treść:** Prowadzący może usunąć szkic; usunięty szkic przestaje istnieć i nic po nim nie zostaje. Opublikowanej ani wycofanej oferty nie da się usunąć — opublikowaną można zamiast tego wycofać.
+- **Powód:** do opublikowanej lub wycofanej oferty mogą prowadzić rezerwacje, które straciłyby punkt odniesienia w historii (R-006, R-050). Szkic nie ma rezerwacji.
+- **Rozważane alternatywy:** miękkie usunięcie opublikowanej oferty; usuwanie oferty, która nie ma żadnej rezerwacji.
+- **Koszt / konsekwencje:** oferta opublikowana choć raz zostaje na zawsze, nawet bez rezerwacji.
+- **Warunek ponownego rozważenia:** jak w R-066.
+- **Powiązane pojęcia i wpisy:** Oferta, R-006, R-050, R-066
+- **Status wpisu:** aktualny
+
+### R-068: Przedział dostępności nie ma stanów
+
+- **Rodzaj:** Decyzja
+- **Treść:** Przedział dostępności nie ma stanów: istnieje od dodania (UC-11) do usunięcia. Przyszły, trwający i miniony to fakty z dat, a to, że przedział jest zajęty, wynika z rezerwacji.
+- **Powód:** dozwolone czynności (zmiana, kopiowanie, usunięcie) nie zależą od sytuacji przedziału (R-049, R-059, R-063).
+- **Rozważane alternatywy:** stany przyszły / trwający / miniony.
+- **Koszt / konsekwencje:** czy wolno zmieniać lub usuwać przedział miniony albo trwający — otwarte (krok 5); jeśli nie, będzie to warunek czasowy na czynności, a nie stan.
+- **Warunek ponownego rozważenia:** pojawi się czynność dozwolona tylko w jakiejś sytuacji przedziału.
+- **Powiązane pojęcia i wpisy:** Przedział dostępności, R-045, R-049, R-059, R-063
 - **Status wpisu:** aktualny
 
 <!--
